@@ -201,6 +201,7 @@ bun = { version = "1" }
 # release). Checksums: https://teamwork-graph.atlassian.com/cli/SHA256SUMS-v<version>
 # Auth and skills: `twg setup` / `twg login` / `twg doctor` after install.
 "http:twg" = { version = "1.4.4", url = "https://teamwork-graph.atlassian.com/cli/twg-darwin-arm64-v{{version}}", bin = "twg" }
+hk = { version = "2.14.0", workflow = "release.yml" }
 
 # ============================================================================
 # Agent Harnesses (installed outside Mise)
