@@ -247,14 +247,9 @@ managed include declares the shared author identity and ghq root on both platfor
 repository-owned root symlink and preserves its entire contents. The included
 shared preferences take precedence over inherited copies of those settings.
 
-The shared identity policy sets `Kevin Chen <kevinmichaelchen@gmail.com>` by
-default, including for the bootstrap checkout at `~/dotfiles`. Under ghq's
-`~/dev/github.com/AspiraVentures/` and `~/dev/github.com/Aspira-Secure/`
-directories it selects `Kevin Chen <kevin.chen@aspiraconnect.com>`. Directory
-matching is case-insensitive and applies to nested repositories and linked
-worktrees whose main repository is in those directories. It matches checkout
-paths, not GitHub remote URLs; work clones elsewhere need a repository-local
-identity override or should be moved into the matching ghq directory.
+The shared identity policy sets `Kevin Chen <kevinmichaelchen@gmail.com>` for
+every checkout, including the bootstrap checkout at `~/dotfiles`. Repositories
+that need a different author use a repository-local `git config user.email`.
 
 `ghq.root` is `~/dev`. Both platform configs deploy this identity include while
 leaving authentication settings local. Ubuntu does not load the Mac-specific
@@ -262,10 +257,8 @@ shared Git settings (SSH URL rewrites, Sublime Text, and delta).
 
 ```bash
 ghq get https://github.com/kevinmichaelchen/skills
-ghq get https://github.com/AspiraVentures/REPO
-ghq get https://github.com/Aspira-Secure/REPO
 ghq root
-git var GIT_AUTHOR_IDENT   # run inside the checkout to verify the selected identity
+git var GIT_AUTHOR_IDENT   # run inside the checkout to verify the identity
 ```
 
 Existing local Git settings are retained. The managed identity include supplies

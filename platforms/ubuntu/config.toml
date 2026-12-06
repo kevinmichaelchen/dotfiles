@@ -82,7 +82,6 @@ idiomatic_version_file_enable_tools = ["pnpm"]
 [dotfiles]
 
 "~/.config/git/identity" = { source = "~/dotfiles/dotfiles/.config/git/identity", mode = "symlink" }
-"~/.config/git/aspira" = { source = "~/dotfiles/dotfiles/.config/git/aspira", mode = "symlink" }
 "~/.gitconfig/identity" = { block = '''
 [include]
     path = ~/.config/git/identity
