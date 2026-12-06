@@ -2,6 +2,15 @@
 
 lockfile_version = 3
 
+[[tools."aqua:1password/cli"]]
+version = "2.43.0"
+backend = "aqua:1password/cli"
+specifiers = ["2.43.0"]
+
+[tools."aqua:1password/cli"."platforms.macos-arm64"]
+checksum = "sha256:daa3d58fd20852a40607c1f0f7b4e1cc982c266e0894568d7ac3fdc8e70b9a3e"
+url = "https://cache.agilebits.com/dist/1P/op2/pkg/v2.43.0/op_darwin_arm64_v2.43.0.zip"
+
 [[tools."aqua:ajeetdsouza/zoxide"]]
 version = "0.10.0"
 backend = "aqua:ajeetdsouza/zoxide"

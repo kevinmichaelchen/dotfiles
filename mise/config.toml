@@ -22,6 +22,7 @@ minimum_release_age = "7d"
 # Replace corepack: read the pnpm version from each repo's package.json
 # packageManager field so mise installs and selects it directly.
 idiomatic_version_file_enable_tools = ["pnpm"]
+trusted_config_paths = ["/Users/kevinchen/.t3/worktrees"]
 
 # Machine-global packages remain separate from versioned development tools.
 # mise's built-in Homebrew support can install these without a pre-existing
@@ -193,6 +194,7 @@ bun = { version = "1" }
 "github:astral-sh/uv" = { version = "latest" }
 "aqua:aws/aws-cli" = "2.40.0"
 "aqua:stripe/stripe-cli" = "1.55.10"
+"aqua:1password/cli" = "2.43.0"                # 1Password CLI (op)
 "github:tw93/Mole" = "V1.71.0"                 # macOS cleaner/optimizer (`mo`); tags use capital V
 "github:dathere/qsv" = "28.0.0"                # CSV toolkit (prebuilt release binary; crates.io stops at 16.1.0)
 "npm:@excalidraw/cli" = "0.3.0"
